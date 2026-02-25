@@ -1,0 +1,129 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Authors
+# @name Authors_GET
+GET {{server}}/admin/Authors
+Authorization: Basic {{username}}:{{password}}
+
+
+### Authors
+# @name Authors_POST
+POST {{server}}/admin/Authors
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 8749080,
+  "name": "name-8749080",
+  "createdAt": "2000-07-03T23:00:00.000Z",
+  "createdBy": "createdBy.57iu0@example.org",
+  "modifiedAt": "2019-05-18T23:00:00.000Z",
+  "modifiedBy": "modifiedBy.57iu0@example.org"
+}
+
+
+### Authors
+# @name Authors_PATCH
+PATCH {{server}}/admin/Authors/8749080
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 8749080,
+  "name": "name-8749080",
+  "createdAt": "2000-07-03T23:00:00.000Z",
+  "createdBy": "createdBy.57iu0@example.org",
+  "modifiedAt": "2019-05-18T23:00:00.000Z",
+  "modifiedBy": "modifiedBy.57iu0@example.org"
+}
+
+
+### Authors
+# @name Authors_DELETE
+DELETE {{server}}/admin/Authors/8749080
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Books
+# @name Books_GET
+GET {{server}}/admin/Books
+Authorization: Basic {{username}}:{{password}}
+
+
+### Books
+# @name Books_POST
+POST {{server}}/admin/Books
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 8508889,
+  "title": "title-8508889",
+  "descr": "descr-8508889",
+  "author": {
+    "ID": 8749080
+  },
+  "genre": {
+    "ID": 29370803
+  },
+  "stock": 63,
+  "price": 37.55,
+  "currency": {
+    "code": "429"
+  },
+  "createdAt": "2020-01-28T23:00:00.000Z",
+  "createdBy": "createdBy.52di1@example.net",
+  "modifiedAt": "2010-06-25T23:00:00.000Z",
+  "modifiedBy": "modifiedBy.52di1@example.com"
+}
+
+
+### Books
+# @name Books_PATCH
+PATCH {{server}}/admin/Books/8508889
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 8508889,
+  "title": "title-8508889",
+  "descr": "descr-8508889",
+  "author": {
+    "ID": 8749080
+  },
+  "genre": {
+    "ID": 29370803
+  },
+  "stock": 63,
+  "price": 37.55,
+  "currency": {
+    "code": "429"
+  },
+  "createdAt": "2020-01-28T23:00:00.000Z",
+  "createdBy": "createdBy.52di1@example.net",
+  "modifiedAt": "2010-06-25T23:00:00.000Z",
+  "modifiedBy": "modifiedBy.52di1@example.com"
+}
+
+
+### Books
+# @name Books_DELETE
+DELETE {{server}}/admin/Books/8508889
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Genres
+# @name Genres_GET
+GET {{server}}/admin/Genres
+Authorization: Basic {{username}}:{{password}}
+
+
+### Currencies
+# @name Currencies_GET
+GET {{server}}/admin/Currencies
+Authorization: Basic {{username}}:{{password}}
